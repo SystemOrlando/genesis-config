@@ -1,5 +1,5 @@
 {
-    "version":  "0.2.23",
+    "version":  "0.2.24",
     "url":  "https://github.com/SystemOrlando/genesis-app/releases/latest",
-    "notas":  "El agente no lee tus credenciales guardadas, los conectores que piden reconectar se ven al instante y los logs ven lo de adentro del modo código"
+    "notas":  "Fondo con tu imagen en toda la app, mejora de resolución, ADB automático y Otra computadora"
 }
