@@ -1,5 +1,5 @@
 {
-    "version":  "0.2.28",
+    "version":  "0.2.29",
     "url":  "https://github.com/SystemOrlando/genesis-app/releases/latest",
-    "notas":  "Dispositivos: una sola pantalla, pestaña Motor, agente con más herramientas y más rápido, color del tema con control de intensidad, y actualizar ya no se atora"
+    "notas":  "Dispositivos: una sola pantalla, pestaña Motor, agente con más herramientas (abre apps por nombre, desplazar, intents, contactos) y más rápido, color del tema con control de intensidad, y actualizar ya no se atora"
 }
