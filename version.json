@@ -1,5 +1,5 @@
 {
-    "version":  "0.2.24",
+    "version":  "0.2.26",
     "url":  "https://github.com/SystemOrlando/genesis-app/releases/latest",
-    "notas":  "Fondo con tu imagen en toda la app, mejora de resolución, ADB automático y Otra computadora"
+    "notas":  "Dispositivos: más estable (ya no se cuelga la tarjeta de video), latencia en ms, agente técnico y escribir con tildes y emojis"
 }
