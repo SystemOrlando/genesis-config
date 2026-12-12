@@ -1,5 +1,5 @@
 {
-    "version":  "0.2.26",
+    "version":  "0.2.27",
     "url":  "https://github.com/SystemOrlando/genesis-app/releases/latest",
-    "notas":  "Dispositivos: más estable (ya no se cuelga la tarjeta de video), latencia en ms, agente técnico y escribir con tildes y emojis"
+    "notas":  "Dispositivos: una sola pantalla, pestaña Motor, agente con más herramientas y más rápido, color del tema con control de intensidad, y actualizar ya no se atora"
 }
